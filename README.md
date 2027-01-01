@@ -9,6 +9,7 @@ Leetcode Problem solutions
 | [0001-two-sum](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,8 +30,13 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 <!---LeetCode Topics End-->
