@@ -6,6 +6,7 @@ Leetcode Problem solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 ## Binary Search
@@ -24,4 +25,8 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0001-two-sum/) | Easy |
 <!---LeetCode Topics End-->
