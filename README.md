@@ -10,6 +10,7 @@ Leetcode Problem solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [2974-minimum-number-game](https://github.com/anjali9494-ship-it/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +41,7 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [2974-minimum-number-game](https://github.com/anjali9494-ship-it/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,6 +50,7 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0258-add-digits/) | Easy |
+| [2974-minimum-number-game](https://github.com/anjali9494-ship-it/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,4 +67,8 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2974-minimum-number-game](https://github.com/anjali9494-ship-it/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 <!---LeetCode Topics End-->
