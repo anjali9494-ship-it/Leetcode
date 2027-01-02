@@ -33,6 +33,7 @@ Leetcode Problem solutions
 | [0001-two-sum](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/anjali9494-ship-it/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ Leetcode Problem solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/anjali9494-ship-it/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/anjali9494-ship-it/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
